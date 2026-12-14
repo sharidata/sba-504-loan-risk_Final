@@ -4,7 +4,7 @@
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR-USERNAME/YOUR-REPO/blob/main/Sharde_Edwards_notebook.ipynb)
 
-> Replace `YOUR-USERNAME/YOUR-REPO` in the badge above with this repository's path so the Colab link works.
+> Replace `sharidata/sba-504-loan-risk_Final` in the badge above with this repository's path so the Colab link works.
 
 ## Summary
 SBA 504 loans finance buildings and equipment for small businesses. A bank puts in at least 50%, a Certified Development Company (CDC) up to 40% through an SBA-guaranteed loan, and the owner at least 10%. A small share of these loans (about 1 in 185 across FY2010 to FY2021) is eventually **charged off**, meaning the lender writes it off as a loss.
