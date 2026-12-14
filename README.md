@@ -2,7 +2,7 @@
 
 **ISOM 835, Predictive Analytics & Machine Learning (Suffolk University)** | Final project | Sharde Edwards (solo)
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR-USERNAME/YOUR-REPO/blob/main/Sharde_Edwards_notebook.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/sharidata/sba-504-loan-risk_Final/blob/main/Sharde_Edwards_notebook.ipynb)
 
 > Replace `sharidata/sba-504-loan-risk_Final` in the badge above with this repository's path so the Colab link works.
 
